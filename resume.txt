@@ -1,0 +1,77 @@
+HARI MERLA
+Software Engineer 
+ hmksp12@gmail.com | +1(205) 538 3212 | Birmingham, AL, US 
+
+SUMMARY
+
+Full Stack Web Developer with 5 years of experience delivering high-performance web applications using React.js, TypeScript, and Python. Skilled in component-driven design, Hooks, Context API, RESTful APIs, and SQL with a strong focus on usability, scalability, and security. Experienced in AWS cloud deployment, Docker/Kubernetes, CI/CD pipelines, and modern UI frameworks (Tailwind, Chakra UI, shadcn). Adept at collaborating with SMEs and stakeholders to build secure, user-centric solutions, with additional expertise in AI/ML as a value-add for automation and intelligent features.
+TECHNICAL SKILLS
+●	Programming Languages: Python, Java, TypeScript, SQL, HTML, JavaScript
+●	Frameworks & Libraries: React, Next.js, Node.js, Django, Flask, jQuery, Tailwind CSS, shadcn, Bootstrap, AG Grid, Plotly, Hibernate
+●	Databases: PostgreSQL, Firebase (NoSQL), Oracle APEX, MongoDB, Redis, Databricks (cloud data pipelines for analytics)
+●	AI & Machine Learning: Scikit-learn, TensorFlow, PyTorch, XGBoost, LangChain, OpenAI APIs, NLTK, HuggingFace Transformers, BERT, Generative AI, RAG (Retrieval-Augmented Generation), Vector Databases (Pinecone, FAISS), Prompt Engineering
+●	Cloud & DevOps: AWS (EC2, S3, Lambda, CloudWatch, API Gateway, DynamoDB, RDS, IAM, SQS, SNS, CloudFormation), Docker, Kubernetes, Jenkins, Nginx, CI/CD
+●	Tools & Platforms: RESTful APIs, Git/GitHub, NPM, CI/CD Pipelines, Firebase, Tableau, WebGPU, AWS CloudWatch
+
+PROFESSIONAL EXPERIENCE 
+
+University of Alabama at Birmingham	Jun 2024 - Current
+Data Information Coordinator/ Web Developer	Birmingham, AL, US
+•	Built and deployed a full stack web application (GeneTerrain) using React, Next.js, TypeScript, and Tailwind CSS, leveraging server-side rendering (SSR) and dynamic routing for optimized performance. Integrated WebGPU, AG Grid, and Plotly to deliver modular components with Hooks for interactive genomic data exploration, enabling researchers to analyze over a million datasets efficiently.
+•	Applied the Context API for shared state management of gene and pathway filters across React components, allowing seamless comparison of cancer patient groups and preventing the need for repeated data reloads during research analysis.
+•	Optimized UI rendering performance using React.memo, useMemo, useCallback, and AG Grid virtualization, enabling smooth navigation and visualization of massive genomic datasets in the browser without lags or delays.
+•	Designed custom React forms with controlled inputs for research parameters such as scale, sigma, and resolution, validating values before triggering analysis to ensure accurate results and minimize researcher errors.
+•	Embedded Plotly charts and WebGPU canvases into React components, delivering zoom, pan, and lasso-selection features that transformed complex genomic data into actionable insights for oncology research.
+•	Integrated Flask APIs in Python for real-time retrieval of gene–gene and gene–pathway data, ensuring React visualizations displayed accurate and up-to-date information during cancer research workflows.
+•	Secured access to research data by integrating Firebase Authentication with React, implementing protected routes and conditional rendering for role-based authorization and compliance with data security requirements.
+•	Highlighted business impact by enabling oncology researchers to filter, visualize, and compare datasets interactively, reducing manual data analysis time and accelerating critical cancer research outcomes.
+•	Deployed the application using Docker on AWS EC2, configured Nginx for optimized delivery of static assets, and monitored frontend usage with CloudWatch to improve system reliability and track user engagement.
+•	Collaborated with data engineering teams to experiment with Databricks notebooks and pipelines for preprocessing and analyzing genomic datasets, ensuring compatibility with the GeneTerrain web application.
+
+TCS / Discover Financial									                 Sep 2019 - Jul 2022
+Software Engineer                                                                                                                                                Chicago, IL, US
+•	Designed and developed a web-based financial services portal (Ultimatix Assistant) using React/TypeScript, building modular components, controlled forms, and Hooks for seamless client interactions with account services, statements, and transaction workflows.
+•	Created dynamic transaction workflows in React with conditional rendering and nested forms, validated in Django backends and integrated with APIs to automate approvals, balance inquiries, and service requests.
+•	Developed backend services with Django for query routing, log parsing, and error tracking, improving reliability and ensuring smooth communication between chatbot modules in financial systems.
+•	Integrated an SVC model with TF-IDF vectorizer into backend services, enabling the chatbot to analyze client queries, predict the correct financial service bot, and route requests efficiently to the Dialogflow API for accurate responses.
+•	Built a Python automation utility to convert Excel-based financial datasets into Dialogflow-compatible bots and integrate them efficiently with Dialogflow APIs, reducing manual effort and accelerating bot deployment.
+•	Automated financial workflows by integrating chatbot services with existing systems such as accounting, payroll, and compliance reporting, reducing repetitive tasks and enabling client self-service.
+•	Built a feedback collection UI (ratings, chips, free text) integrated with Python APIs and PostgreSQL, capturing client feedback to improve chatbot usability and service adoption across financial platforms.
+•	Developed an NLP-powered summarizer to process lengthy financial and compliance documents, exposing APIs to generate concise training data and improve chatbot accuracy for client interactions.
+•	Deployed backend microservices with Gunicorn and Docker, creating scalable containerized environments that improved reliability and simplified production operations for financial platforms.
+•	Implemented AWS CloudWatch dashboards, logs, and alerts to monitor chatbot usage, track financial service health, and proactively resolve performance bottlenecks.
+•	Participated in Agile sprints, contributing to planning, reviews, and retrospectives, and collaborating with financial product teams to deliver chatbot features incrementally.
+•	Applied web security practices including input validation, encryption for sensitive transactions, and secure API integration, ensuring compliance with financial industry standards.
+
+Trinity Technolabs	      Jun 2018 - Aug 2019
+Software Engineer.                                                                                                                                            Hyderabad, India
+•	Collaborated on building enterprise applications using Django, contributing modular backend components that supported scalability, reliability, and maintainability, aligning with enterprise standards for large-scale systems in the financial domain.
+•	Designed and integrated RESTful APIs in Python to enable secure, efficient communication between microservices, improving backend interoperability and ensuring smooth data flow across applications and internal tools.
+•	Implemented MongoDB solutions for handling unstructured financial datasets, ensuring secure storage, easy retrieval, and audit compliance for large-scale data workloads used in reporting and analytics.
+•	Configured Redis caching to improve application responsiveness, lowering query latency during peak traffic and optimizing performance for high-volume financial transactions.
+•	Administered GitHub repositories, reviewed pull requests, and maintained CI/CD automation, ensuring code quality, stable builds, and efficient collaboration across the engineering team.
+•	Automated deployment workflows with Jenkins and Docker, containerizing backend services to streamline delivery and improve deployment reliability across multiple environments.
+•	Integrated Tableau dashboards with Python backends, providing real-time visualization of financial data and actionable insights for decision-makers.
+•	Supported React.js integration with Python APIs, enabling smooth account operations, reporting interfaces, and a responsive experience for end users.
+•	Utilized NumPy and Pandas in backend services for preprocessing, data cleaning, and analytics, improving data pipelines and enabling efficient financial reporting.
+•	Unified AWS S3 for file storage and AWS EC2 for hosting containerized Python microservices, ensuring cost efficiency and maintaining availability of financial applications.
+
+
+EDUCATION 
+
+University of Alabama at Birmingham - Master’s degree in data science | 2022 - 2024 | Birmingham, AL, US
+
+KL University - Bachelor’s degree in computer science engineering | 2015 - 2019 | Guntur, TS, India
+PROJECTS
+
+●	Game Zone: Built a video game discovery web application using React 18, TypeScript, Tailwind CSS, Chakra UI, and Bootstrap. Implemented modern UI design, state management, and backend integration for seamless content display (Link).
+
+●	Clinical Data Insights using RAG Model: Engineered a RAG model with Flask, React, LangChain, Firebase, and OpenAI to analyze patient records, provide summaries, detect anomalies, and identify key health indicators using advanced AI techniques (Link).
+
+●	Comedian ChatBot: Created Comedian AI Assistant for humor generation using Langchain, OpenAI, Streamlit, and HuggingFace Spaces, hosted on render cloud for accessibility(Link).
+
+●	SavingsGuru: Devised a Flask web application in a UA 24-hour hackathon, facilitating user analysis and providing solution to user’s spending habits. Analyzed Python, Flask, OpenAI, Plotly, and Kaggle for comprehensive analysis and visualization capabilities (Link).
+
+●	MovieHub: A website enabling users to retrieve comprehensive movie information, employing HTML, CSS, JavaScript, REST API, and React technologies. Please find the GitHub code (Link).
+
+●	GameGuruBot: Tuned Hugging Face openai-gpt model using a gaming dataset to enhance answer gaming-related questions; leveraged pandas, NLTK, and transformers libraries to preprocess and fine-tune the model.
